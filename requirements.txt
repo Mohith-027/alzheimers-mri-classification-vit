@@ -1,0 +1,13 @@
+torch
+torchvision
+super-gradients
+albumentations
+split-folders[full]
+imutils
+numpy
+pandas
+matplotlib
+scikit-learn
+Pillow
+requests
+kaggle
